@@ -34,7 +34,7 @@ import (
 )
 
 // version is set at build time via -ldflags "-X main.version=vX.Y.Z".
-var version string
+var version = "dev"
 
 // buildVersion returns version when -ldflags set it. go install and go
 // build set none, so it falls back to the module version that go records,
